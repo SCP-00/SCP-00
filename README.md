@@ -37,6 +37,10 @@ I build complete software products: I define the problem, model the data, write 
 
 ## 🚀 Featured projects
 
+### 📚 [AIbook](https://github.com/SCP-00/aibook) — Audiobook studio with a text-based audio editor
+Turns EPUB/text into multi-voice audiobooks with ZONOS3-Mini or Qwen3-TTS. Its Studio works like a video editor: a timeline with tracks, waveforms, trims, fades, background layers, and per-line voice, attitude and language. Includes a CLI and an MCP server for agent use.
+`Python` `FastAPI` `React` `TypeScript` `ZONOS3` `Qwen3-TTS` `MCP`
+
 ### 🌿 [farmacy-erp](https://github.com/SCP-00/farmacy-erp) — Pharmacy ERP + POS + B2C store
 Offline-capable point of sale that keeps selling without internet, FEFO batch inventory, loyalty points, RBAC and four payment gateways (Wompi, Stripe, MercadoPago, cash). Money rules and totals are computed on the server only; stock discount is atomic under concurrency.
 `TypeScript` `React` `Node` `PostgreSQL` `Prisma` `Redis` `Docker` `Tauri`
@@ -45,8 +49,8 @@ Offline-capable point of sale that keeps selling without internet, FEFO batch in
 Local-first fitness ecosystem: measure your body, then train what is weak. React + Tauri + SQLite, no accounts, no telemetry, LAN sharing. A versioned export contract connects anthropometric analysis with training plans.
 `TypeScript` `React` `Tauri 2` `SQLite` `PWA` · [live demo](https://scp-00.github.io/Fitness/)
 
-### 🎙️ [ALEX ecosystem](https://github.com/SCP-00/alex-teacher) — Local-first voice learning platform
-Language tutor, real-time voice conversation, speech-to-speech translation and grammar training running on one shared local engine (Whisper ASR + llama.cpp LLM + ZONOS3 TTS). Being unified into a single application with one launcher and shared resources.
+### 🎙️ [ALEX ecosystem](https://github.com/SCP-00/alex) — Local-first voice learning platform
+Language tutor, real-time voice conversation, speech-to-speech translation and grammar training in one process, on one shared local engine (Whisper ASR + llama.cpp LLM + ZONOS3 TTS).
 `Python` `llama.cpp` `Whisper` `ZONOS3` `Flask` `SQLite`
 
 ### 📱 [vibro-keyboard](https://github.com/SCP-00/vibro-keyboard) — Offline Android keyboard
