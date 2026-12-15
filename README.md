@@ -41,10 +41,6 @@ I build complete software products: I define the problem, model the data, write 
 Offline-capable point of sale that keeps selling without internet, FEFO batch inventory, loyalty points, RBAC and four payment gateways (Wompi, Stripe, MercadoPago, cash). Money rules and totals are computed on the server only; stock discount is atomic under concurrency.
 `TypeScript` `React` `Node` `PostgreSQL` `Prisma` `Redis` `Docker` `Tauri`
 
-### 🦀 [athenas](https://github.com/SCP-00/athenas) — Engineering platform for local AI
-Rust platform that turns documentation and hardware facts into reproducible local-AI experiments: model/runtime comparison, metrics, quality evaluation and stored evidence.
-`Rust` `llama.cpp` `local AI`
-
 ### 🏋️ [Fitness](https://github.com/SCP-00/Fitness) — BodyLab + TrainingLab (evolving into FreeBody)
 Local-first fitness ecosystem: measure your body, then train what is weak. React + Tauri + SQLite, no accounts, no telemetry, LAN sharing. A versioned export contract connects anthropometric analysis with training plans.
 `TypeScript` `React` `Tauri 2` `SQLite` `PWA` · [live demo](https://scp-00.github.io/Fitness/)
